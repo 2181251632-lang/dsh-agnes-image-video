@@ -1,0 +1,62 @@
+{
+  "plugins": [
+    {
+      "description": {
+        "zh": "Agnes Image 2.5 Flash 与 Agnes Video 2.5 Flash：两个工具 + 图形设置页，共用同一个 API Key。图像支持文生图 / 图生图 / 多图合成，1K–4K 档位 × 8 种画幅；视频支持文生视频 / 首尾帧控制 / 图片音频参考，固定 720P、4–12 秒。设置页可在线填 key、测试连通性、调整生成参数默认值。",
+        "en": "Agnes Image 2.5 Flash + Agnes Video 2.5 Flash: two tools + a settings page, sharing one API key. Images support text-to-image / image-to-image / multi-image compose with 1K–4K tiers and 8 aspect ratios; videos support text-to-video / keyframe / reference modes, always 720P, 4–12 seconds. The settings page edits the key, tests connectivity, and tunes generation defaults live."
+      },
+      "homepage": "https://github.com/2181251632-lang/dsh-agnes-image-video",
+      "title": {
+        "zh": "Agnes 图像与视频生成工具",
+        "en": "Agnes Image & Video"
+      },
+      "name": "dsh-agnes-image-video",
+      "metadata": {
+        "category": "vision",
+        "keywords": [
+          "image-generation",
+          "video-generation",
+          "agnes",
+          "settings-ui"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWduZXMtZnJhbWUiIHgxPSI4IiB5MT0iNyIgeDI9IjI4IiB5Mj0iMjkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNEM4REZGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0IyNENGRiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iNy41IiB5PSI4LjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIxNiIgcng9IjMuMiIgc3Ryb2tlPSJ1cmwoI2FnbmVzLWZyYW1lKSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8cGF0aCBkPSJNMTEgMjEuNSBMMTUuMiAxNi42IEwxOC4zIDIwIEwyMC45IDE3LjIgTDI1IDIxLjUiIHN0cm9rZT0idXJsKCNhZ25lcy1mcmFtZSkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyMi42IiBjeT0iMTIuOSIgcj0iMS42IiBmaWxsPSJ1cmwoI2FnbmVzLWZyYW1lKSIvPgogIDxwYXRoIGQ9Ik0xOCAyNy42IFYyOS40IE0xNC40IDI3LjYgTDE0LjQgMjguNiBNMjEuNiAyNy42IEwyMS42IDI4LjYiIHN0cm9rZT0idXJsKCNhZ25lcy1mcmFtZSkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "repository": {
+        "url": "https://github.com/2181251632-lang/dsh-agnes-image-video"
+      },
+      "versions": [
+        {
+          "publishTimestamp": 0,
+          "version": "1.0.0",
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ],
+  "description": {
+    "zh": "dsh-agnes-image-video 的 format 1 市场索引，可直接作为 dshmarket 索引源或合并进 dsh-plugin-catalog。",
+    "en": "Format-1 market index for dsh-agnes-image-video; usable as a dshmarket index source or merged into dsh-plugin-catalog."
+  },
+  "title": {
+    "zh": "Agnes 媒体插件（单条目索引）",
+    "en": "Agnes media plugin (single-entry index)"
+  },
+  "format": 1,
+  "metadata": {
+    "sortKeys": {},
+    "labels": {},
+    "categories": {
+      "vision": {
+        "title": {
+          "zh": "视觉与多模态",
+          "en": "Vision & multimodal"
+        }
+      }
+    }
+  }
+}
